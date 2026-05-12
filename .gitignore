@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Personal notes
+project_notes.md
+
+# Temporary files
+*.tmp
+*.log
+
+# Backups and archives
+Data/archive/
+Data/backup_before_2025/
